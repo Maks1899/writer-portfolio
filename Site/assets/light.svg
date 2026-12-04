@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <pattern id="texture" width="9" height="8" patternUnits="userSpaceOnUse">
+      <path d="M1 2h1m4 4h1m1-6h1M2 7h1" stroke="#f6d6a0" stroke-width=".5" opacity=".27"/>
+    </pattern>
+  </defs>
+  <path fill="#563644" d="M0 0h600v420H0z"/>
+  <path fill="url(#texture)" d="M0 0h600v420H0z"/>
+  <path d="M23 22h554v376H23Z" fill="none" stroke="#f6d6a0" opacity=".55"/>
+  <path d="M29 28h542v364H29Z" fill="none" stroke="#f6d6a0" stroke-width=".55" opacity=".42"/>
+  <circle cx="300" cy="165" r="99" fill="#67434b"/>
+    <circle cx="300" cy="165" r="77" fill="#805550"/>
+    <path d="M159 246h282M228 246v-97l72-58 72 58v97Z" fill="#412934" stroke="#d5a47d" stroke-width="2"/>
+    <path d="m211 154 89-75 89 75m-60-52V80h18v40m-73 126v-52h52v52" fill="none" stroke="#d5a47d" stroke-width="2"/>
+    <path d="M242 165h21v28h-21zm95 0h21v28h-21z" fill="#b48769"/>
+    <path d="M289 158h22v24h-22z" fill="#f7cf8b"/>
+    <path d="M300 158v24m-11-12h22" stroke="#84584d"/>
+    <path d="M177 244q-9-38-30-58m24 44q-30-6-38-24m285 37q13-38 35-58m-25 39q24-5 39-24" fill="none" stroke="#a8796c" stroke-width="1.6"/>
+  <g fill="#f6d6a0" text-anchor="middle">
+    <text x="300" y="279" font-family="Arial, sans-serif" font-size="12" letter-spacing="3.5">SHORT FICTION</text>
+    <text font-family="Georgia, serif" font-size="44"><tspan x="300" y="333">The Light We Leave On</tspan></text>
+    <path d="M271 369h20m18 0h20m-29-4 4 4-4 4-4-4Z" fill="none" stroke="#f6d6a0" opacity=".7"/>
+  </g>
+</svg>
